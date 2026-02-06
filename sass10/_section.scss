@@ -1,0 +1,257 @@
+.sectionthri {
+  margin: 28px 60px;
+  .boxes {
+    display: flex;
+    gap: 20px;
+
+    @include mobile {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+  }
+}
+h1 {
+  font-weight: 900;
+  font-style: Bold;
+  font-size: 55px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.box {
+  @include mobile {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  width: 715px;
+  height: 508.0001220703125px;
+  top: 276px;
+  left: 100px;
+  gap: 24px;
+  opacity: 1;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-right: 24px;
+  padding-bottom: 20px;
+  padding-left: 24px;
+  border-width: 1px;
+  border: 1px solid #0000001a;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 667px;
+  height: 124px;
+  gap: 16px;
+  opacity: 1;
+
+  img {
+    border-radius: 8.66px;
+  }
+  button {
+    width: 126px;
+    height: 44px;
+    gap: 20px;
+    opacity: 1;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 20px;
+    padding-bottom: 12px;
+    background: #f0f0f0;
+  }
+}
+.h3 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+ul {
+  font-family: Satoshi;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.tp {
+  display: flex;
+  gap: 70px;
+}
+h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.card1 {
+  display: flex;
+  gap: 300px;
+}
+input {
+  width: 326px;
+  height: 48px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+}
+button {
+  width: 119px;
+  height: 48px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+}
+.box1 {
+  width: 505px;
+  height: 458px;
+  top: 276px;
+  left: 835px;
+  gap: 24px;
+  opacity: 1;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-right: 24px;
+  padding-bottom: 20px;
+  padding-left: 24px;
+  border-width: 1px;
+  border: 1px solid #0000001a;
+}
+.btn {
+  width: 457px;
+  height: 60px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 16px;
+  padding-right: 54px;
+  padding-bottom: 16px;
+  padding-left: 54px;
+}
+.nm {
+  display: flex;
+  align-items: center;
+  gap: 370px;
+}
+h6 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+h3 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+}
+h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+ol {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+h4 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+}
+h5 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+  color: red;
+}
+button {
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+.sectionwan {
+  margin: 80px 50px;
+  .section {
+    display: flex;
+  }
+  .box {
+    width: 1240px;
+    height: 180px;
+    top: 864px;
+    left: 100px;
+    justify-content: space-between;
+    opacity: 1;
+    border-radius: 20px;
+    padding-top: 36px;
+    padding-right: 64px;
+    padding-bottom: 36px;
+    padding-left: 64px;
+
+    display: flex;
+    background: #000000;
+    h1 {
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 40px;
+      line-height: 45px;
+      letter-spacing: 0%;
+      color: white;
+    }
+  }
+  input {
+    width: 349px;
+    height: 48px;
+    gap: 12px;
+    opacity: 1;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+  }
+  button {
+    width: 349px;
+    height: 46px;
+    gap: 12px;
+    opacity: 1;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+  }
+}

@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  margin: 60px 90px;
+  justify-content: space-between;
+  gap: 20px;
+}
+nav input {
+  width: 577px;
+  height: 48px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  @in;
+}
+nav a {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+nav .input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sectionthri {
+  margin: 28px 60px;
+}
+.sectionthri .boxes {
+  display: flex;
+  gap: 20px;
+}
+.sectionthri h1 {
+  font-weight: 900;
+  font-style: Bold;
+  font-size: 55px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.sectionthri .box {
+  width: 715px;
+  height: 508.0001220703px;
+  top: 276px;
+  left: 100px;
+  gap: 24px;
+  opacity: 1;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-right: 24px;
+  padding-bottom: 20px;
+  padding-left: 24px;
+  border-width: 1px;
+  border: 1px solid rgba(0, 0, 0, 0.1019607843);
+}
+.sectionthri .card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 667px;
+  height: 124px;
+  gap: 16px;
+  opacity: 1;
+}
+.sectionthri .card img {
+  border-radius: 8.66px;
+}
+.sectionthri .card button {
+  width: 126px;
+  height: 44px;
+  gap: 20px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  background: #F0F0F0;
+}
+.sectionthri .h3 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.sectionthri ul {
+  font-family: Satoshi;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.sectionthri .tp {
+  display: flex;
+  gap: 70px;
+}
+.sectionthri h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.sectionthri .card1 {
+  display: flex;
+  gap: 300px;
+}
+.sectionthri input {
+  width: 326px;
+  height: 48px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+}
+.sectionthri button {
+  width: 119px;
+  height: 48px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+}
+.sectionthri .box1 {
+  width: 505px;
+  height: 458px;
+  top: 276px;
+  left: 835px;
+  gap: 24px;
+  opacity: 1;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-right: 24px;
+  padding-bottom: 20px;
+  padding-left: 24px;
+  border-width: 1px;
+  border: 1px solid rgba(0, 0, 0, 0.1019607843);
+}
+.sectionthri .btn {
+  width: 457px;
+  height: 60px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 16px;
+  padding-right: 54px;
+  padding-bottom: 16px;
+  padding-left: 54px;
+}
+.sectionthri .nm {
+  display: flex;
+  align-items: center;
+  gap: 370px;
+}
+.sectionthri h6 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.sectionthri h3 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+}
+.sectionthri h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.sectionthri ol {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.sectionthri h4 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+}
+.sectionthri h5 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  vertical-align: middle;
+  color: red;
+}
+.sectionthri button {
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+.sectionwan {
+  margin: 80px 50px;
+}
+.sectionwan .section {
+  display: flex;
+}
+.sectionwan .box {
+  width: 1240px;
+  height: 180px;
+  top: 864px;
+  left: 100px;
+  justify-content: space-between;
+  opacity: 1;
+  border-radius: 20px;
+  padding-top: 36px;
+  padding-right: 64px;
+  padding-bottom: 36px;
+  padding-left: 64px;
+  display: flex;
+  background: #000000;
+}
+.sectionwan .box h1 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 45px;
+  letter-spacing: 0%;
+  color: white;
+}
+.sectionwan input {
+  width: 349px;
+  height: 48px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+}
+.sectionwan button {
+  width: 349px;
+  height: 46px;
+  gap: 12px;
+  opacity: 1;
+  border-radius: 62px;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+}
+
+footer {
+  margin: 140px 100px;
+}
+footer .footer {
+  display: flex;
+  justify-content: space-between;
+}
+footer .footer p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  color: rgba(0, 0, 0, 0.6);
+}
+footer .footer h3 {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+footer .footer a {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0px;
+  color: rgba(0, 0, 0, 0.6);
+  text-decoration: none;
+}/*# sourceMappingURL=index.css.map */
